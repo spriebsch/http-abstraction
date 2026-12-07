@@ -2,6 +2,7 @@
   "name": "spriebsch/http-abstraction",
   "description": "A simple HTTP abstraction that makes your application easily testable.",
   "type": "project",
+  "license": "BSD-3-Clause",
   "require": {
     "php": ">=8.4"
   },
