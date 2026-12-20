@@ -4,7 +4,7 @@ parameters:
     - src
     - tests
   bootstrapFiles:
-    - /usr/local/bin/phpunit
+    - /opt/php-devbox/tools/phpunit/vendor/autoload.php
   excludePaths:
     - src/autoload.php
     - tests/autoload.php (?)

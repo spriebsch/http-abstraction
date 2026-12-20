@@ -12,6 +12,11 @@ final class OkHttpResponseTest extends TestCase
     {
         $response = new OkHttpResponse();
 
+        $this->assertResponseCode($response);
+    }
+
+    private function assertResponseCode(HttpResponse $response): void
+    {
         $this->assertSame(204, $response->responseCode());
     }
 

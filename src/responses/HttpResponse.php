@@ -4,6 +4,8 @@ namespace spriebsch\http;
 
 interface HttpResponse
 {
+    public function responseCode(): int;
+
     public function send(): void;
 
     /**
